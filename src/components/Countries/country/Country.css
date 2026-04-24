@@ -1,0 +1,22 @@
+img{
+    width:300px;
+    height: 200px;
+}
+
+h1{
+    padding: 10px;
+    background-color: aqua;
+    color: rgb(73, 73, 53);
+}
+
+span{
+    padding: 10px;
+    background-color: blueviolet;
+    color: beige;
+}
+
+h4{
+    color: rgb(69, 7, 240);
+    padding: 10px;
+    background-color: rgb(226, 179, 179);
+}
